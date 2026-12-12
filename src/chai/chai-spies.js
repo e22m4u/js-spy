@@ -282,4 +282,4 @@ export function chaiSpies(chai, _) {
 
   Assertion.overwriteMethod('max', max);
   Assertion.overwriteMethod('most', max);
-}
+};
